@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MESSI 10 | The Ultimate Dark Console</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@700&family=Plus+Jakarta+Sans:wght@300;500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="cursor-trail"></div>
+    <div class="cursor-core"></div>
+
+    <header>
+        <div class="navbar">
+            <div class="logo" onclick="showConsoleView('main-dashboard')">MESSI<span>10</span></div>
+            <div class="system-status">SYSTEM STATUS: <span>ACTIVE // GOAT_EDITION</span></div>
+        </div>
+    </header>
+
+    <div id="main-dashboard" class="console-wrapper active">
+        
+        <aside class="console-panel left-panel">
+            <div class="panel-header">
+                <span class="tag">BIOGRAPHY</span>
+                <h2>THE IDENTITY</h2>
+            </div>
+            <div class="panel-body bio-scrollable">
+                <p>Born on June 24, 1987, in Rosario, Argentina, Lionel Andrés Messi arrived at FC Barcelona as a 13-year-old prodigy with a growth hormone deficiency. What followed was the complete rewriting of football history.</p>
+                <p>An anomaly of nature—fusing impossible low-center-of-gravity dribbling, deep tactical vision, and an unmerciful finishing instinct. He did not just dominate eras; he broke the sport's baseline metrics.</p>
+                
+                <div class="console-fact-grid">
+                    <div class="c-fact"><span>NAME</span><p>L. ANDRÉS MESSI</p></div>
+                    <div class="c-fact"><span>ROLE</span><p>PLAYMAKER / #10</p></div>
+                    <div class="c-fact"><span>ORIGIN</span><p>ROSARIO, ARG</p></div>
+                    <div class="c-fact"><span>STATUS</span><p>IMMORTALIZED</p></div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="console-panel main-panel">
+            
+            <div class="tabs-menu">
+                <button class="tab-btn active" onclick="switchTab('trophies-tab')">GOLDEN CABINET</button>
+                <button class="tab-btn" onclick="switchTab('peak-tab')">THE 2012 PEAK</button>
+                <button class="tab-btn" onclick="switchTab('all-time-tab')">CAREER IMPACT</button>
+                <button class="tab-btn highlight-tab" onclick="switchTab('video-tab')">THE MASTERPIECE GOAL 🎬</button>
+            </div>
+
+            <div id="trophies-tab" class="tab-content active">
+                <p class="section-intro">Select an elite silverware asset to decrypt its visual archive and full historical telemetry:</p>
+                <div class="stats-grid">
+                    
+                    <div class="stat-card" style="--bg-img: url('8_ballon.jpg');" onclick="openAwardVault('ballon-dor')">
+                        <div class="card-bg-overlay"></div>
+                        <span class="card-num">08</span>
+                        <div class="card-text-wrapper">
+                            <h3>Ballon d'Or</h3>
+                            <p>Absolute Record Holder.</p>
+                            <span class="action-hint">DECRYPT DATA →</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card" style="--bg-img: url('6_golden.webp');" onclick="openAwardVault('golden-boot')">
+                        <div class="card-bg-overlay"></div>
+                        <span class="card-num">06</span>
+                        <div class="card-text-wrapper">
+                            <h3>Golden Shoe</h3>
+                            <p>Continental Top Scorer.</p>
+                            <span class="action-hint">DECRYPT DATA →</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card" style="--bg-img: url('messi_holding.avif');" onclick="openAwardVault('world-cup')">
+                        <div class="card-bg-overlay"></div>
+                        <span class="card-num">01</span>
+                        <div class="card-text-wrapper">
+                            <h3>FIFA World Cup</h3>
+                            <p>Completed Football in 2022.</p>
+                            <span class="action-hint">DECRYPT DATA →</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card" style="--bg-img: url('2.jpg');" onclick="openAwardVault('champions-league')">
+                        <div class="card-bg-overlay"></div>
+                        <span class="card-num">04</span>
+                        <div class="card-text-wrapper">
+                            <h3>UCL Titles</h3>
+                            <p>European Masterclasses.</p>
+                            <span class="action-hint">DECRYPT DATA →</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="peak-tab" class="tab-content">
+                <div class="peak-detailed-wrapper">
+                    <h3>THE 91-GOAL ANOMALY (CALENDAR YEAR 2012)</h3>
+                    <p>In 2012, Messi achieved the absolute physical and statistical peak of football history, shattering Gerd Müller's 40-year-old world record of 85 goals.</p>
+                    <div class="breakdown-grid">
+                        <div class="b-box"><h5>79</h5><p>FC Barcelona Goals</p></div>
+                        <div class="b-box"><h5>12</h5><p>Argentina Goals</p></div>
+                        <div class="b-box"><h5>22</h5><p>Total Assists</p></div>
+                        <div class="b-box"><h5>69</h5><p>Total Apps</p></div>
+                    </div>
+                    <div class="console-note">// CONSOLE NOTE: Averaging 1.31 goals per game, unmatched in athletics history.</div>
+                </div>
+            </div>
+
+            <div id="all-time-tab" class="tab-content">
+                <div class="peak-detailed-wrapper">
+                    <h3>THE OVERALL QUANTUM LEAP</h3>
+                    <p>Messi's numbers transcend normal football logic. He is not just a scorer, but the most lethal playmaker ever.</p>
+                    <div class="breakdown-grid">
+                        <div class="b-box gold"><h5>800+</h5><p>Official Goals</p></div>
+                        <div class="b-box gold"><h5>360+</h5><p>Official Assists</p></div>
+                        <div class="b-box gold"><h5>45</h5><p>Team Trophies</p></div>
+                        <div class="b-box gold"><h5>100+</h5><p>Individual Prizes</p></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="video-tab" class="tab-content">
+                <div class="video-section-wrapper">
+                    <div class="video-header">
+                        <span class="tag-alert">// THE MAGNUM OPUS</span>
+                        <h3>THE ANKLE-BREAKER FROM ROSARIO (VS GETAFE 2007)</h3>
+                        <p>Widely considered the greatest solo goal ever scored. Starting from his own half, 19-year-old Messi bypassed 5 defenders and the goalkeeper in 12 seconds, mirroring Maradona's Goal of the Century.</p>
+                    </div>
+                    <div class="video-container-frame">
+                     <video src="ankra.mp4" controls style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; border: none;"></video>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <div id="archive-view" class="console-wrapper">
+        <aside class="vault-sidebar">
+            <button class="back-btn" onclick="showConsoleView('main-dashboard')">← RETURN TO MAIN CORE</button>
+            <div class="vault-nav-links">
+                <button id="btn-vault-ballon-dor" onclick="switchVaultContent('vault-ballon-dor')">// BALLON D'OR</button>
+                <button id="btn-vault-world-cup" onclick="switchVaultContent('vault-world-cup')">// WORLD CUP 2022</button>
+                <button id="btn-vault-golden-boot" onclick="switchVaultContent('vault-golden-boot')">// GOLDEN SHOE</button>
+                <button id="btn-vault-champions-league" onclick="switchVaultContent('vault-champions-league')">// CHAMPIONS LEAGUE</button>
+            </div>
+        </aside>
+
+        <main class="vault-gallery-area">
+            
+            <div id="vault-ballon-dor" class="vault-content">
+                <div class="vault-split-layout">
+                    <div class="vault-extended-details">
+                        <span class="gold-text">HISTORICAL LOG // 8X GOLDEN BALLS</span>
+                        <h2>THE GREATEST DOMINANCE IN SPORTS HISTORY</h2>
+                        <div class="details-body">
+                            <p>Lionel Messi's relationship with the France Football Ballon d'Or is an era-defining narrative. Winning his first in 2009 at age 22, and his eighth in 2023 at age 36, he spans nearly two decades at the absolute pinnacle of global athletics.</p>
+                            <p><strong>Timeline & Metrics:</strong></p>
+                            <ul>
+                                <li><strong>2009-2012:</strong> The Historic 4-In-A-Row (The Pep Guardiola Era).</li>
+                                <li><strong>2015:</strong> The MSN Treble Domination year.</li>
+                                <li><strong>2019 & 2021:</strong> Carrying transitions and Copa America glory.</li>
+                                <li><strong>2023:</strong> The World Cup coronation reward.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="vault-bento-media">
+                        <div class="bento-grid">
+                            <div class="bento-item wide"><img src="Messi_and_bek_in_ballon.jpg" alt="Messi and Beckham at Ballon d'Or"></div>
+                            <div class="bento-item"><img src="Messi_All_ballondors.jfif" alt="Messi with all Ballon d'Or awards"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="vault-world-cup" class="vault-content">
+                <div class="vault-split-layout">
+                    <div class="vault-extended-details">
+                        <span class="gold-text">HISTORICAL LOG // QATAR 2022</span>
+                        <h2>COMPLETING THE GAME OF FOOTBALL</h2>
+                        <div class="details-body">
+                            <p>The definitive coronation that ended all debates. In December 2022 at the Lusail Stadium in Doha, Messi lifted the one trophy that eluded him, concluding the most poetic script in football history.</p>
+                            <p><strong>Tournament Data Breakdown:</strong></p>
+                            <ul>
+                                <li><strong>7 Matches Played:</strong> 7 Goals & 3 World-Class Assists.</li>
+                                <li><strong>Knockout Masterclass:</strong> Scored in the Round of 16, Quarters, Semis, and twice in the Final.</li>
+                                <li><strong>Ultimate MVP:</strong> Only player to win 2 FIFA World Cup Golden Balls.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="vault-bento-media">
+                        <div class="bento-grid single"><div class="bento-item giant"><img src="kiss_world.jpg" alt="Messi kissing the World Cup"></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="vault-golden-boot" class="vault-content">
+                <div class="vault-split-layout">
+                    <div class="vault-extended-details">
+                        <span class="gold-text">HISTORICAL LOG // 6X GOLDEN SHOES</span>
+                        <h2>PURE STATISTICAL ANNIHILATION</h2>
+                        <div class="details-body">
+                            <p>Awarded to the absolute top domestic league goalscorer across all European football leagues. Messi won 6 European Golden Shoes, a record that remains completely unmatched.</p>
+                            <p><strong>Key campaigns:</strong></p>
+                            <ul>
+                                <li><strong>The 50-Goal Realm (2011/12):</strong> An untouchable European record.</li>
+                                <li><strong>Back-to-Back Mastery:</strong> Retained the award across multiple consecutive seasons, defeating elite traditional strikers while playing as a dynamic playmaker.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="vault-bento-media">
+                        <div class="bento-grid single"><div class="bento-item giant"><img src="kiss_golden.jpg" alt="Messi kissing Golden Boot"></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="vault-champions-league" class="vault-content">
+                <div class="vault-split-layout">
+                    <div class="vault-extended-details">
+                        <span class="gold-text">HISTORICAL LOG // 4X KINGS OF EUROPE</span>
+                        <h2>ARCHITECT OF EUROPEAN MASTERCLASSES</h2>
+                        <div class="details-body">
+                            <p>The UEFA Champions League was Messi's playground for modern football evolution. Winning it 4 times with FC Barcelona (2006, 2009, 2011, 2015), he orchestrated the most feared club squads ever seen.</p>
+                            <p><strong>Legendary Campaigns:</strong></p>
+                            <ul>
+                                <li><strong>Rome 2009:</strong> The iconic header against Manchester United.</li>
+                                <li><strong>Wembley 2011:</strong> The ultimate tactical demolition of Sir Alex Ferguson's side.</li>
+                                <li><strong>Berlin 2015:</strong> Driving the unstoppable MSN trident to a historical continental treble.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="vault-bento-media">
+                        <div class="bento-grid">
+                            <div class="bento-item"><img src="Cover.webp" alt="Champions League Cover"></div>
+                            <div class="bento-item wide"><img src="_.jpg" alt="Messi with Champions League trophy"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <footer class="console-footer">
+        <p>CONSOLE OS V4.0 // CODED FOR THE GOAT © 2026</p>
+    </footer>
+
+    <script>
+        const trail = document.querySelector('.cursor-trail');
+        const core = document.querySelector('.cursor-core');
+        let trailX = 0, trailY = 0, targetX = 0, targetY = 0;
+
+        document.addEventListener('mousemove', (e) => {
+            targetX = e.clientX; targetY = e.clientY;
+            core.style.left = targetX + 'px'; core.style.top = targetY + 'px';
+        });
+
+        function animateTrail() {
+            trailX += (targetX - trailX) * 0.15; trailY += (targetY - trailY) * 0.15;
+            trail.style.left = trailX + 'px'; trail.style.top = trailY + 'px';
+            requestAnimationFrame(animateTrail);
+        }
+        animateTrail();
+
+        function initCursorHover() {
+            document.querySelectorAll('button, .stat-card, .logo, .vault-nav-links button').forEach(el => {
+                el.onmouseenter = () => {
+                    trail.style.width = '60px'; trail.style.height = '60px';
+                    trail.style.backgroundColor = 'rgba(226, 183, 68, 0.08)';
+                };
+                el.onmouseleave = () => {
+                    trail.style.width = '35px'; trail.style.height = '35px';
+                    trail.style.backgroundColor = 'transparent';
+                };
+            });
+        }
+        initCursorHover();
+
+        function showConsoleView(viewId) {
+            document.querySelectorAll('.console-wrapper').forEach(w => w.classList.remove('active'));
+            document.getElementById(viewId).classList.add('active');
+        }
+
+        function switchTab(tabId) {
+            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+            document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+            event.currentTarget.classList.add('active');
+            document.getElementById(tabId).classList.add('active');
+        }
+
+        function openAwardVault(awardId) {
+            showConsoleView('archive-view');
+            switchVaultContent('vault-' + awardId);
+        }
+
+        function switchVaultContent(vaultId) {
+            document.querySelectorAll('.vault-content').forEach(v => v.classList.remove('active'));
+            document.querySelectorAll('.vault-nav-links button').forEach(b => b.classList.remove('active'));
+            document.getElementById(vaultId).classList.add('active');
+            document.getElementById('btn-' + vaultId).classList.add('active');
+        }
+    </script>
+</body>
+</html>
